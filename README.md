@@ -116,28 +116,6 @@ Open http://localhost:3000.
 - **Frontend → Vercel:** *New Project* → set **Root Directory** to `kiran-web`,
   and set env var `NEXT_PUBLIC_API_BASE` to your deployed backend URL.
 
----
-
-## The demo: "Ayesha's journey" (≈3 minutes)
-
-Use the **⋯ Demo → Seed "Ayesha"** button (it backdates a check-in one month
-so the Monthly Companion works without waiting).
-
-1. **Meet Ayesha** (Peshawar, 34). Seeding triggers the **Monthly Companion**,
-   which greets her by name and references last month — *memory, live*.
-2. **Awareness Guide** — tap "Teach me to check"; play the gentle **Urdu
-   voice** with English subtitles on screen. Don't dwell; show the tone.
-3. **The pivot** — "I noticed something": the **Risk Assessor** runs triage and
-   produces the **sentence for someone she trusts.** Read it aloud. *(The money moment.)*
-4. **Care Finder** — watch the live **tool call** find a free screening centre
-   near Peshawar.
-5. **Close on the data** — open **📚 Sources**: every claim, cited.
-
-Keep `🔒 Private · no photos` visible throughout. Have a screen-recording as a
-backup in case live fails.
-
----
-
 ## Responsible-design note
 
 We are a team building a tool for women's health and we are not the clinical
