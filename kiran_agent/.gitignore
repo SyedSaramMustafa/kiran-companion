@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+tmp_test/
+venv/
+.venv/
+
+# Local pip prefix artifacts (if installed into the project dir)
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+share/
+
+# Kiran runtime data (per-user monthly log)
+kiran_data/
+
+# Generated audio (TTS/STT scratch)
+*.mp3
+*.wav
+
+# Node / Next.js (frontend lives alongside)
+node_modules/
+.next/
+out/

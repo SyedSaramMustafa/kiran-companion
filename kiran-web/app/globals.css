@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --canvas: 251 246 242;     /* cream */
+  --surface: 255 255 255;    /* card */
+  --surface-2: 243 233 225;  /* sand */
+  --ink: 110 39 74;          /* plum-700 text */
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: 22 16 20;        /* deep plum-black */
+  --surface: 35 26 33;       /* elevated card */
+  --surface-2: 47 35 45;     /* secondary surface */
+  --ink: 245 234 240;        /* warm near-white text */
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, #fae4ec 0%, transparent 55%),
+    radial-gradient(900px 500px at -10% 10%, #f3e9e1 0%, transparent 50%),
+    rgb(var(--canvas));
+}
+
+.dark body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, #3a1f2e 0%, transparent 55%),
+    radial-gradient(900px 500px at -10% 10%, #241a22 0%, transparent 50%),
+    rgb(var(--canvas));
+}
+
+/* Smooth, accessible theme transition */
+@media (prefers-reduced-motion: no-preference) {
+  body,
+  body * {
+    transition: background-color 0.25s ease, border-color 0.25s ease,
+      color 0.2s ease;
+  }
+}
+
+/* Urdu text blocks: right-to-left, larger line-height for Nastaliq */
+.urdu {
+  font-family: var(--font-urdu), serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.2;
+}
+
+/* Subtle custom scrollbar */
+.scroll-soft::-webkit-scrollbar { width: 8px; }
+.scroll-soft::-webkit-scrollbar-thumb {
+  background: rgba(124, 45, 84, 0.18);
+  border-radius: 999px;
+}
+.dark .scroll-soft::-webkit-scrollbar-thumb { background: rgba(224, 122, 155, 0.25); }
+.scroll-soft::-webkit-scrollbar-track { background: transparent; }
+
+@layer components {
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-ink/15 bg-surface/70 px-2.5 py-1 text-xs text-ink/80;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-plum px-5 py-2.5 text-sm font-medium text-white shadow-soft transition hover:bg-plum-600 active:scale-95 disabled:opacity-40 disabled:active:scale-100;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/20 bg-surface/70 px-4 py-2 text-sm font-medium text-ink transition hover:bg-surface active:scale-95;
+  }
+}

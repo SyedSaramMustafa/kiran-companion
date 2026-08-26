@@ -1,0 +1,28 @@
+# ---- Secrets (NEVER commit) ----
+**/.env
+**/.env.local
+*.env
+
+# ---- Python backend ----
+__pycache__/
+*.pyc
+kiran_agent/Lib/
+kiran_agent/Scripts/
+kiran_agent/Include/
+kiran_agent/share/
+kiran_agent/pyvenv.cfg
+kiran_agent/kiran_data/
+kiran_agent/tmp/
+kiran_agent/tmp_test/
+kiran_agent/tmp_diag/
+
+# ---- Node / Next.js frontend ----
+node_modules/
+kiran-web/.next/
+kiran-web/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# ---- OS / editor ----
+.DS_Store
+*.log

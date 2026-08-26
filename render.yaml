@@ -1,0 +1,17 @@
+# Render blueprint for the Kiran FastAPI backend.
+# Deploy: push to GitHub, then "New + → Blueprint" on render.com and pick this repo.
+# Set OPENAI_API_KEY in the Render dashboard (it is marked sync:false so it is
+# never committed).
+services:
+  - type: web
+    name: kiran-api
+    runtime: python
+    rootDir: kiran_agent
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.api.app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.5"
